@@ -49,7 +49,7 @@ git clone https://github.com/YOUR_USERNAME/c-server-Divinity-of-Jesus.git
 cd c-server-Divinity-of-Jesus
 
 # Compile
-gcc server.c -o server
+gcc src/server.c -o server
 
 # Run the server
 ./server
